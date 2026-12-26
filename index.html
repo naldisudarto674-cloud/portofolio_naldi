@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Di Manggarai, kopi bukan sekadar suguhan. Ia adalah jabat tangan pertama, simbol keramahan, dan cara tanah Flores menyambutmu dengan kehangatan.</title>
+    <!-- Google Fonts 'Poppins' -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* CSS Dasar & Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+        body {
+            background-color: #fdfbf7;
+            color: #333230;
+            line-height: 1.6;
+            padding-top: 70px;
+        }
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        /* NAVBAR ELEGAN */
+        header {
+            background-color: #2c1a11;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1100px;
+            margin: auto;
+            padding: 15px 20px;
+        }
+        .navbar .logo {
+            color: #ffffff;
+            font-size: 1.4rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+        .navbar .logo span {
+            color: #d4a373;
+        }
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+        .nav-links a {
+            color: #e6dfda;
+            text-decoration: none;
+            font-size: 0.95rem;
+            font-weight: 400;
+            transition: color 0.3s ease;
+        }
+        .nav-links a:hover {
+            color: #d4a373; 
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+            background: linear-gradient(rgba(44, 26, 17, 0.75), rgba(44, 26, 17, 0.75)), url('image: url("nalfoto (2).jpg")') no-repeat center center/cover;
+            color: white;
+            border-radius: 10px;
+            margin-bottom: 50px;
+            margin-top: 20px;
+        }
+        .hero h1 { font-size: 2.8rem; margin-bottom: 15px; font-weight: 700; }
+        .hero p { font-size: 1.2rem; font-weight: 300; max-width: 700px; margin: auto; }
+        
+        /* Section Utama */
+        .main-section {
+            padding: 60px 0;
+        }
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+            color: #2c1a11;
+            font-size: 2rem;
+            position: relative;
+        }
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 3px;
+            background-color: #8c6239;
+            margin: 10px auto 0 auto;
+            border-radius: 2px;
+        }
+
+        /* Tentang Section */
+        .tentang-text {
+            text-align: center;
+            max-width: 800px;
+            margin: auto;
+            font-size: 1.1rem;
+            color: #555;
+        }
+
+        /* Katalog Kopi */
+        .kopi-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+        .kopi-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.04);
+            border: 1px solid #f0e6df;
+            transition: transform 0.3s ease;
+        }
+        .kopi-card:hover {
+            transform: translateY(-5px);
+        }
+        .kopi-info { padding: 25px; }
+        .kopi-info h3 { color: #2c1a11; margin-bottom: 10px; font-size: 1.3rem; }
+        .badge {
+            background-color: #8c6239;
+            color: white;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            display: inline-block;
+            margin-bottom: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        /* Kontak Section */
+        .kontak-wrapper {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+            max-width: 600px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid #f0e6df;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.04);
+        }
+        .kontak-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            font-size: 1.1rem;
+            color: #444;
+        }
+        .kontak-item a {
+            color: #8c6239;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+        .kontak-item a:hover {
+            color: #2c1a11;
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 25px;
+            margin-top: 60px;
+            background-color: #2c1a11;
+            color: #e6dfda;
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. NAVIGATION BAR -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">Kopi<span>Manggarai</span></div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#tentang">Tentang</a></li>
+                <li><a href="#katalog">Jenis Kopi</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        
+        <!-- 2. HERO SECTION -->
+        <section id="home" class="hero">
+            <h1>Cita Rasa Kopi Manggarai</h1>
+            <p>Menjelajah keunikan aroma dan tradisi permata hitam dari dataran tinggi Flores, Nusa Tenggara Timur.</p>
+        </section>
+
+        <!-- 3. TENTANG SECTION -->
+        <section id="tentang" class="main-section">
+            <h2 class="section-title">Tentang Kopi Manggarai</h2>
+            <p class="tentang-text">
+                Di Manggarai, kopi bukan sekadar suguhan. Ia adalah jabat tangan pertama, simbol keramahan, dan cara tanah Flores menyambutmu dengan kehangatan.
+                Setiap tegukan Kopi Manggarai membawa kita menyusuri lereng perbukitan subur, tempat para petani merawat tradisi dengan cinta yang tulus
+                Hitamnya Kopi Manggarai adalah lambang keteguhan, sementara keunikan rasanya adalah bukti bahwa keindahan Flores selalu membekas di hati.
+                Kopi Manggarai mengajarkan kita bahwa hasil yang luar biasa lahir dari ketabahan, dirawat di ketinggian tanah vulkanik, dan dipetik hanya saat matang sempurna.
+            </p>
+        </section>
+
+        <!-- 4. KATALOG JENIS KOPI -->
+        <section id="katalog" class="main-section">
+            <h2 class="section-title">Jenis Kopi Pilihan</h2>
+            
+            <div class="kopi-grid">
+                <!-- Kartu Kopi 1 -->
+                <div class="kopi-card">
+                    <div class="kopi-info">
+                        <span class="badge">Arabika</span>
+                        <h3>Arabika Manggarai (Colol)</h3>
+                        <p>Ditanam di ketinggian di atas 1.200 mdpl. Memiliki keunikan rasa yang cenderung asam segar (*citrusy*) dengan sentuhan rasa buah-buahan yang khas serta aroma yang sangat harum memikat.</p>
+                    </div>
+                </div>
+
+                <!-- Kartu Kopi 2 -->
+                <div class="kopi-card">
+                    <div class="kopi-info">
+                        <span class="badge">Robusta</span>
+                        <h3>Robusta Manggarai</h3>
+                        <p>Tumbuh subur di dataran yang lebih rendah. Terkenal dengan *body* yang tebal (pekat), rasa cokelat hitam yang kuat, tingkat keasaman rendah, dan aroma wangi yang khas tradisi Flores.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. KONTAK SECTION -->
+        <section id="kontak" class="main-section">
+            <h2 class="section-title">Hubungi Kami</h2>
+            <div class="kontak-wrapper">
+                <p style="text-align: center; margin-bottom: 10px; color: #666;">Tertarik untuk bekerja sama, memesan, atau sekadar bertanya seputar Kopi Manggarai? Silakan hubungi kami:</p>
+                
+                <div class="kontak-item">
+                    <span>📞</span> 
+                    <strong>No. HP / WA:</strong> 
+                    <a href="https://wa.me/081221914065" target="_blank">+6281221914065</a>
+                </div>
+
+                <div class="kontak-item">
+                    <span>✉️</span> 
+                    <strong>Email:</strong> 
+                    <a href="mailto:info@kopimanggarai.com">naldisudarto674@gmail.com</a>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; Mengenal Portofolio Kopi Manggarai. Nyong Flores.</p>
+    </footer>
+
+</body>
+</html>
